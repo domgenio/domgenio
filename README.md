@@ -1,20 +1,16 @@
-# Sobre mim
+BEM-VINDO AO MEU GRIMÓRIO DE CÓDIGOS! 🔮
 
+<p align="center">
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbW81Z3R4dzJ4Z3R5OHp4b3R5OHp4b3R5OHp4b3R5OHp4b3R5JnBvXz1k/l0IxYD16t9SyDGfYc/giphy.gif" width="100%" alt="Anime Magic Banner">
+</p>
 
-- 👋 Olá me chamo dom, sou aluno da rede Estadual do Paraná.
-- 👀 Estou interessado em aprender novas linguagens de programação e aprimorar o conhecimento na área.
-- 🌱 Atualmente estou cursando
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+---
 
-👉 Atualmente em sala estamos estudando
-![Scratch](https://img.shields.io/badge/Scratch-4D97FF?style=for-the-badge&logo=Scratch&logoColor=white)
-![Javascript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![Github](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
+## 📜 FICHA DE PERSONAGEM (STATUS DO MAGO)
 
-Qualquer dúvida entre em contato
-<a href="mailto:dom.rosas@escola.pr.gov.br" target="_blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"/></a>
-
-![](https://media1.tenor.com/m/Pt3WqGJBXLUAAAAd/blackhole-space.gif)
-
-![]()
+```ini
+[NOME]: Dom 🧑‍💻
+[RAÇA]: Humano / Dev Otaku
+[CLASSE]: Mago de Código em Ascensão 🧙‍♂️
+[GUILDA]: Rede Estadual do Paraná 🏫
+[RANK]: Iniciante Lendário (Pronto para o próximo nível!)
